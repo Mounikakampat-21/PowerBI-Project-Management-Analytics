@@ -4,6 +4,23 @@
 ![Dashboard Screenshot](https://github.com/Engy2003/Project_Management-PowerBI_Dashboard/blob/main/Images/Timeline.png)
 ![Dashboard Screenshot](https://github.com/Engy2003/Project_Management-PowerBI_Dashboard/blob/main/Images/Budget.png)
 
+## My Contributions
+
+This portfolio project is based on the original Project Management Power BI Dashboard by Engy2003.
+
+My work on this project focuses on understanding the dashboard structure, exploring Power Query transformations, reviewing DAX calculations, and analyzing project management metrics.
+
+### Learning Outcomes
+- Explored interactive Power BI report navigation.
+- Studied project timeline and Gantt chart visualizations.
+- Reviewed DAX measures for task status and budget utilization.
+- Understood calendar tables and date relationships.
+- Explored project budget and performance analysis.
+
+### Original Project Attribution
+Original repository: https://github.com/Engy2003/Project_Management-PowerBI_Dashboard
+
+The original author's license and attribution are retained.
 This repository contains the complete Power BI project for a comprehensive Project Management Dashboard. This solution is designed to provide a 360-degree view of project performance, enabling project managers, stakeholders, and teams to track tasks, monitor timelines, and manage budgets effectively.
 
 ## 🚀 Business Value & Key Insights
